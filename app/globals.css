@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body { background: #121214; min-height: 100vh; }
+input, select { outline: none; }
+input:focus, select:focus { border-color: #d4af37 !important; }
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #1f1f23; }
+::-webkit-scrollbar-thumb { background: #3f3f46; border-radius: 3px; }
